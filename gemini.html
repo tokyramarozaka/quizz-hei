@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Tech Moderne</title>
+    <link rel="stylesheet" href="gemini.css">
+</head>
+
+<body>
+    <main class="quiz-container" id="quiz-box">
+        <div id="quiz-content">
+            <div class="quiz-header">
+                <span id="question-count">Question 1/3</span>
+                <div class="progress-bar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+
+            <h2 id="question-text">Chargement de la question...</h2>
+
+            <div class="options-grid" id="options-container">
+            </div>
+        </div>
+
+        <div id="result-container">
+            <h2>Quiz Terminé !</h2>
+            <div class="score-circle" id="score-display">0/0</div>
+            <p id="feedback-text">Bravo pour vos efforts !</p>
+            <button class="restart-btn" onclick="location.reload()">Recommencer</button>
+        </div>
+    </main>
+
+    <script src="gemini.js"></script>
+</body>
+
+</html>
